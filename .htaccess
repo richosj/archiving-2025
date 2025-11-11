@@ -1,0 +1,8 @@
+# 404 에러 페이지 지정
+ErrorDocument 404 /404.php
+
+# config 폴더 접근 차단
+<FilesMatch "^(db\.php|.*\.bak|.*\.old)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
